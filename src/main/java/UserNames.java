@@ -10,6 +10,14 @@ public class UserNames
         System.out.printf("Sum: %d\n", sum);
     }
 
+    void meth2()
+    {
+        System.out.println("This is meth2");
+        String name = "Rama";
+        System.out.println("Name: " + name);
+
+    }
+
 
     public static void main(String[] args)
     {
